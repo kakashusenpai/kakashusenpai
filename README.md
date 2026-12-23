@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:0EA5E9&height=220&section=header&text=KAKASHUSENPAI&fontSize=58&fontColor=F8FAFC&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20Platform%20%26%20Infrastructure%20Architect&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header Banner"/>
+<!-- Animated Header Banner (self-hosted SVG) -->
+<img src="./assets/header.svg" width="100%" alt="KAKASHUSENPAI - Cloud Engineer | Platform & Infrastructure Architect"/>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/kakashusenpai">
@@ -171,10 +171,6 @@ current_mission: "Building scalable, secure, zero-downtime cloud platforms."
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kakashusenpai&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kakashusenpai&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=7C3AED&area=true&area_color=1E293B&hide_border=true&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Activity Graph"/>
-
 </div>
 
 ---
@@ -183,6 +179,6 @@ current_mission: "Building scalable, secure, zero-downtime cloud platforms."
 
 **`status: open to interesting cloud architecture & platform engineering problems`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0D1117&height=120&section=footer" width="100%" alt="Footer Banner"/>
+<img src="./assets/footer.svg" width="100%" alt="Footer Banner"/>
 
 </div>
