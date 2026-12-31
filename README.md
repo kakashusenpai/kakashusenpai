@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- Animated Header Banner (self-hosted SVG) -->
@@ -208,3 +209,4 @@ engineer:
 <img src="./assets/footer.svg" width="100%" alt="Footer Banner"/>
 
 </div>
+
