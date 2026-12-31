@@ -47,6 +47,19 @@
 - 🤝 Open to collaborate on: **open-source DevOps tooling, IaC modules, CI/CD templates**
 - ⚡ Philosophy: *"Infrastructure is code. Drift is a bug. Observability is non-negotiable."*
 
+## 🔎 Also Known As
+
+Shiva Sharma is also known online as **KakashiSan69**
+and **KakashiSenpai**.
+
+- Previous username: `KakashiSan69`
+- Current GitHub: [@kakashusenpai](https://github.com/kakashusenpai)
+- Portfolio: https://kakashuu.vercel.app/
+- Organization: Eternal Bot Community
+
+This profile represents the same developer identity
+previously associated with KakashiSan69.
+
 ```yaml
 engineer:
   name: "Shiva Sharma"
